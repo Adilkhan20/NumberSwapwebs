@@ -1,0 +1,97 @@
+/* Reset defaults */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00d4d4, #007a7a);
+  padding: 20px;
+}
+
+/* Inner card */
+.inner {
+  background-color: #ffffff;
+  padding: 40px;
+  margin: 20px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #007a7a;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Input styling */
+.inputclass {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.inputclass input {
+  padding: 12px 14px;
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.inputclass input:focus {
+  outline: none;
+  border-color: #00d4d4;
+  box-shadow: 0 0 8px rgba(0, 212, 212, 0.5);
+}
+
+/* Button styling */
+.button {
+  padding: 12px 24px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #00d4d4, #00a0a0);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #00a0a0, #007a7a);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Button container */
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.button1{
+  margin: 5px;
+}
+.button2{
+  margin: 5px;
+}
